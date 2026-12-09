@@ -7,8 +7,8 @@
 [![Gradio](https://img.shields.io/badge/UI-Gradio-blue.svg)](https://gradio.app/)
 [![License](https://img.shields.io/badge/License-MIT-purple.svg)](LICENSE)
 
-> **Projet TAL / NLP — Master Professionnel en Data Science & Smart Data (DSSD — Option Web Intelligence)**  
-> **Institution :** École Supérieure de l'Économie Numérique  
+> **Projet TAL / NLP — Master Professionnel en Data Science and Software Development **  
+> **Institution :** École Supérieure de l'Économie Numérique(ESEN)  
 > **Réalisé par :** Ismail Zeine, Med Moukhtar, Elhoucceine Mouhamed  
 > **Enseignant responsable :** Dr. Riadh BOUSLIMI  
 > **Thème :** Projet 3 — Chatbot de support client bilingue (Français / Arabe) avec RAG hybride, re-ranking multilingue, mémoire conversationnelle, gestion de l'incertitude et escalade humaine.
@@ -239,6 +239,6 @@ L'évaluation systématique sur le banc d'essai bilingue de **20 questions** (10
 
 ## 👥 9. Auteurs & Encadrement
 
-* **Réalisé par :** Ismail Zeine, Med Moukhtar, Elhoucceine Mouhamed — Master DSSD, Option Web Intelligence (WI)
+* **Réalisé par :** Ismail Zeine, Med Moukhtar, Elhoucceine Mouhamed — Master DSSD
 * **Encadrant pédagogique :** Dr. Riadh BOUSLIMI
-* **Établissement :** Université de Tunis El Manar — Faculté des Sciences de Tunis
+* **Établissement :** École Supérieure de l'Économie Numérique(ESEN)
