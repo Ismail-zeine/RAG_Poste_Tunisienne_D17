@@ -8,7 +8,7 @@
 [![License](https://img.shields.io/badge/License-MIT-purple.svg)](LICENSE)
 
 > **Projet TAL / NLP — Master Professionnel en Data Science & Smart Data (DSSD — Option Web Intelligence)**  
-> **Institution :** Université de Tunis El Manar — Faculté des Sciences de Tunis  
+> **Institution :** École Supérieure de l'Économie Numérique  
 > **Réalisé par :** Ismail Zeine, Med Moukhtar, Elhoucceine Mouhamed  
 > **Enseignant responsable :** Dr. Riadh BOUSLIMI  
 > **Thème :** Projet 3 — Chatbot de support client bilingue (Français / Arabe) avec RAG hybride, re-ranking multilingue, mémoire conversationnelle, gestion de l'incertitude et escalade humaine.
